@@ -58,3 +58,7 @@ Use `deploy/kvm/ansible/site.yml` with your inventory to configure hosts end-to-
 Topology template is prefilled in:
 - `deploy/kvm/ansible/inventory.ini`
 - `deploy/kvm/hosts.json`
+
+
+## Runbook
+For a full end-to-end deployment with `<DASHBOARD_IP>` dashboard and `<NODE_1_IP>/<NODE_2_IP>` KVM hosts, see `DEPLOYMENT_RUNBOOK.md` in repo root.
