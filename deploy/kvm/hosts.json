@@ -1,0 +1,18 @@
+[
+  {
+    "id": "<NODE_1_ID>",
+    "name": "<NODE_1_NAME>",
+    "address": "<NODE_1_IP>",
+    "cpuCapacity": 64,
+    "ramCapacityGb": 256,
+    "state": "ready"
+  },
+  {
+    "id": "<NODE_2_ID>",
+    "name": "<NODE_2_NAME>",
+    "address": "<NODE_2_IP>",
+    "cpuCapacity": 64,
+    "ramCapacityGb": 256,
+    "state": "ready"
+  }
+]
