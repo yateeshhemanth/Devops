@@ -9,14 +9,9 @@ This directory includes everything required to deploy the platform in a KVM-base
 - `cloud-init/kvm-node-user-data.yaml` bootstrap template for new KVM VMs.
 
 ## 1) Host prerequisites
-For dashboard node (<DASHBOARD_IP>):
+Run:
 ```bash
-MODE=dashboard bash deploy/scripts/preflight_kvm.sh
-```
-
-For each KVM host (<NODE_1_IP>/<NODE_2_IP>):
-```bash
-MODE=host bash deploy/scripts/preflight_kvm.sh
+bash deploy/scripts/preflight_kvm.sh
 ```
 
 Checks include:
@@ -54,11 +49,3 @@ curl -fsS http://<host>/api/v1/dashboard
 
 ## 5) Optional automation (Ansible)
 Use `deploy/kvm/ansible/site.yml` with your inventory to configure hosts end-to-end.
-
-Topology template is prefilled in:
-- `deploy/kvm/ansible/inventory.ini`
-- `deploy/kvm/hosts.json`
-
-
-## Runbook
-For a full end-to-end deployment with `<DASHBOARD_IP>` dashboard and `<NODE_1_IP>/<NODE_2_IP>` KVM hosts, see `DEPLOYMENT_RUNBOOK.md` in repo root.

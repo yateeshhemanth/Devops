@@ -22,8 +22,6 @@ make package-release
 ```
 Then follow `deploy/kvm/README.md` to install service files and nginx.
 
-Use `deploy/kvm/hosts.json` for your host inventory (e.g., <NODE_1_IP> and <NODE_2_IP>) and run dashboard on <DASHBOARD_IP> with `HOSTS_FILE=/opt/kvm-platform/config/hosts.json`.
-
 ## Deploy on Render
 1. Push this repo to GitHub.
 2. In Render, create **New Web Service** from repo.
