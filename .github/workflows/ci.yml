@@ -64,9 +64,6 @@ jobs:
       - name: Deploy locally and smoke test
         run: make deploy-local
 
-      - name: Run the smoke test again
-        run: make smoke-backend
-
       - name: Stop the backend
         if: always()
         run: |
