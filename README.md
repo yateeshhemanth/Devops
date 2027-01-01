@@ -40,6 +40,10 @@ This repo includes:
 
 ---
 
+## Architecture and CI
+
+The React frontend calls the Go backend API. The Go backend keeps prototype state in memory and can load host metadata from a JSON file. The main GitHub Actions workflow, [.github/workflows/ci.yml](.github/workflows/ci.yml), runs the Go tests and builds the frontend.
+
 ## Quick start (backend)
 
 ### 1) Run tests
@@ -113,7 +117,7 @@ Creates:
 - `release/kvm-platform-<timestamp>.tar.gz`
 
 ### 3) Install on KVM VM/host
-Follow `deploy/kvm/README.md`:
+Replace the placeholder addresses before deploying. Follow `deploy/kvm/README.md`:
 - extract under `/opt/kvm-platform`
 - install `systemd` service
 - install `nginx` reverse proxy config
