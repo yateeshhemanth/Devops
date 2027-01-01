@@ -9,7 +9,7 @@ BIN_FILE="${ROOT_DIR}/backend/bin/kvm-api"
 is_valid_backend_pid() {
   local pid="$1"
   kill -0 "$pid" 2>/dev/null || return 1
-  ps -p "$pid" -o args= 2>/dev/null | grep -q "${BIN_FILE}"
+  grep -qF "${BIN_FILE}" <<< "$(ps -p "$pid" -o args= 2>/dev/null)"
 }
 
 if [[ -f "${PID_FILE}" ]]; then

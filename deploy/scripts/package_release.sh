@@ -14,7 +14,7 @@ echo "[package] building backend binary"
 
 echo "[package] building frontend"
 (cd "$ROOT_DIR" && npm install && npm run build)
-cp -r "$ROOT_DIR/dist"/* "$PKG_DIR/web/"
+cp -R "$ROOT_DIR/dist"/* "$PKG_DIR/web/"
 
 cp "$ROOT_DIR/deploy/kvm/systemd/kvm-platform.service" "$PKG_DIR/systemd/"
 cp "$ROOT_DIR/deploy/kvm/nginx/kvm-platform.conf" "$PKG_DIR/nginx/"
