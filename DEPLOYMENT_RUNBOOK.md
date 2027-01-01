@@ -1,6 +1,6 @@
-# Deployment Runbook (<DASHBOARD_IP> dashboard + <NODE_1_IP>/<NODE_2_IP> KVM hosts)
+# Deployment Runbook (`<DASHBOARD_IP>` dashboard + `<NODE_1_IP>`/`<NODE_2_IP>` KVM hosts)
 
-This is the exact deployment flow for your topology.
+This is an example deployment flow. Replace all placeholders before deploying.
 
 ## Topology
 - `<DASHBOARD_IP>` → Dashboard/API server
@@ -27,7 +27,7 @@ make package-release
 ## 2) Configure host inventory
 Edit `deploy/kvm/hosts.json` with your final host metadata.
 
-Current default is already:
+Example addresses to replace:
 - `<NODE_1_IP>`
 - `<NODE_2_IP>`
 
