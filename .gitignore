@@ -1,3 +1,9 @@
 .local-backend.log
 .local-backend.pid
 backend/bin/
+node_modules/
+dist/
+release/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
