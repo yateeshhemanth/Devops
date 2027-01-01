@@ -32,7 +32,16 @@ jobs:
           node-version: '22'
 
       - name: Install frontend deps
-        run: npm install
+        run: npm ci
 
       - name: Build frontend
         run: npm run build
+
+  scripts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: shellcheck
+        run: shellcheck deploy/scripts/*.sh
