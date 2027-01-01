@@ -61,9 +61,17 @@ The Go binary serves the built UI from `STATIC_DIR`.
 
 Addresses in the docs and in `deploy/kvm/hosts.json` are placeholders like `<NODE_1_IP>`.
 
+## Tests
+
+```bash
+make test-backend       # Go tests for the API handlers, the in-memory store and config helpers
+npm test                # vitest tests for the UI's API client
+make deploy-local       # builds and starts the backend, then runs the smoke test
+```
+
 ## CI
 
-There are two workflows. `ci.yml` runs the Go tests, builds the UI and runs shellcheck on the deploy scripts. `node.js.yml` is the stock Node.js template workflow and builds the UI on Node 18, 20 and 22.
+There are two workflows. `ci.yml` runs the Go tests, builds the UI, runs the vitest tests, runs shellcheck on the deploy scripts, and has an e2e job that runs `make deploy-local` and the smoke test. `node.js.yml` is the stock Node.js template workflow and builds the UI on Node 18, 20 and 22.
 
 ## Notes
 
